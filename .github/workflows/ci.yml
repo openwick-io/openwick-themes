@@ -10,4 +10,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node tools/build.mjs --check
-      - run: node --test tools/
+      - run: node --test tools/tools.test.mjs
