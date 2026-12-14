@@ -1,0 +1,35 @@
+# Catppuccin Mocha for Openwick.
+# Palette: Catppuccin (https://catppuccin.com), MIT.
+format = 1
+
+[meta]
+id = "catppuccin-mocha"
+name = "Catppuccin Mocha"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "The darkest Catppuccin flavour: soft pastels on deep blue-grey."
+
+[ui]
+bg = "#181825"
+surface = "#1e1e2e"
+surface-2 = "#313244"
+surface-3 = "#45475a"
+text = "#cdd6f4"
+text-2 = "#bac2de"
+muted = "#9399b2"
+faint = "#6c7086"
+accent = "#cba6f7"
+up = "#a6e3a1"
+down = "#f38ba8"
+info = "#89b4fa"
+neutral = "#b4befe"
+warn = "#fab387"
+
+[syntax]
+keyword = "#cba6f7"
+function = "#89b4fa"
+string = "#a6e3a1"
+number = "#fab387"
+builtin = "#94e2d5"

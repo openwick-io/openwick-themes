@@ -1,0 +1,35 @@
+# Catppuccin Frappé for Openwick.
+# Palette: Catppuccin (https://catppuccin.com), MIT.
+format = 1
+
+[meta]
+id = "catppuccin-frappe"
+name = "Catppuccin Frappé"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Catppuccin's muted, low-contrast dark flavour."
+
+[ui]
+bg = "#292c3c"
+surface = "#303446"
+surface-2 = "#414559"
+surface-3 = "#51576d"
+text = "#c6d0f5"
+text-2 = "#b5bfe2"
+muted = "#949cbb"
+faint = "#737994"
+accent = "#ca9ee6"
+up = "#a6d189"
+down = "#e78284"
+info = "#8caaee"
+neutral = "#babbf1"
+warn = "#ef9f76"
+
+[syntax]
+keyword = "#ca9ee6"
+function = "#8caaee"
+string = "#a6d189"
+number = "#ef9f76"
+builtin = "#81c8be"

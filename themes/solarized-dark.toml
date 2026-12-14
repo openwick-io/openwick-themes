@@ -1,0 +1,36 @@
+# Solarized Dark for Openwick.
+# Palette: Solarized by Ethan Schoonover (https://ethanschoonover.com/solarized), MIT.
+format = 1
+
+[meta]
+id = "solarized-dark"
+name = "Solarized Dark"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Precision colours on deep teal, tuned for low eye strain."
+
+[ui]
+bg = "#002b36"
+surface = "#073642"
+surface-2 = "#0b4150"
+surface-3 = "#12505f"
+text = "#93a1a1"
+text-2 = "#839496"
+muted = "#6f858b"
+faint = "#586e75"
+accent = "#268bd2"
+up = "#859900"
+down = "#dc322f"
+info = "#2aa198"
+neutral = "#6c71c4"
+warn = "#b58900"
+accent-ink = "#fdf6e3"
+
+[syntax]
+keyword = "#859900"
+function = "#268bd2"
+string = "#2aa198"
+number = "#d33682"
+builtin = "#cb4b16"

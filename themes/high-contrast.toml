@@ -1,0 +1,39 @@
+# High Contrast for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "high-contrast"
+name = "High Contrast"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "Apache-2.0"
+description = "Pure black and white with saturated signals, for maximum legibility."
+
+[ui]
+bg = "#000000"
+surface = "#000000"
+surface-2 = "#141414"
+surface-3 = "#262626"
+text = "#ffffff"
+text-2 = "#f0f0f0"
+muted = "#c8c8c8"
+faint = "#9a9a9a"
+accent = "#ffd400"
+up = "#00e676"
+down = "#ff5252"
+info = "#40c4ff"
+neutral = "#e0a0ff"
+warn = "#ffab40"
+line = "#5a5a5a"
+line-2 = "#8a8a8a"
+line-3 = "#ffffff"
+grid-line = "#1f1f1f"
+
+[syntax]
+keyword = "#e0a0ff"
+function = "#40c4ff"
+string = "#00e676"
+number = "#ffd400"
+builtin = "#ffab40"

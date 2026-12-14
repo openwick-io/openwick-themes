@@ -1,0 +1,35 @@
+# Nord for Openwick.
+# Palette: Nord (https://www.nordtheme.com), MIT.
+format = 1
+
+[meta]
+id = "nord"
+name = "Nord"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Arctic, north-bluish colours with frost accents."
+
+[ui]
+bg = "#2e3440"
+surface = "#3b4252"
+surface-2 = "#434c5e"
+surface-3 = "#4c566a"
+text = "#eceff4"
+text-2 = "#d8dee9"
+muted = "#a3acbd"
+faint = "#7b8598"
+accent = "#88c0d0"
+up = "#a3be8c"
+down = "#bf616a"
+info = "#81a1c1"
+neutral = "#b48ead"
+warn = "#ebcb8b"
+
+[syntax]
+keyword = "#81a1c1"
+function = "#88c0d0"
+string = "#a3be8c"
+number = "#b48ead"
+builtin = "#8fbcbb"

@@ -1,0 +1,37 @@
+# Solarized Light for Openwick.
+# Palette: Solarized by Ethan Schoonover (https://ethanschoonover.com/solarized), MIT.
+format = 1
+
+[meta]
+id = "solarized-light"
+name = "Solarized Light"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Precision colours on warm paper, tuned for low eye strain."
+
+[ui]
+bg = "#eee8d5"
+surface = "#fdf6e3"
+surface-2 = "#f1ead7"
+surface-3 = "#e4ddc8"
+text = "#073642"
+text-2 = "#586e75"
+muted = "#657b83"
+faint = "#93a1a1"
+accent = "#268bd2"
+up = "#5f7a00"
+down = "#dc322f"
+info = "#1f8f87"
+neutral = "#6c71c4"
+warn = "#b58900"
+accent-ink = "#fdf6e3"
+accent-text = "#1f6fb0"
+
+[syntax]
+keyword = "#5f7a00"
+function = "#268bd2"
+string = "#2aa198"
+number = "#d33682"
+builtin = "#cb4b16"

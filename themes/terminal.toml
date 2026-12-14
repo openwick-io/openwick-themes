@@ -1,0 +1,35 @@
+# Terminal for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "terminal"
+name = "Terminal"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "Apache-2.0"
+description = "Amber phosphor on black, after the trading terminals of the eighties."
+
+[ui]
+bg = "#000000"
+surface = "#0a0a08"
+surface-2 = "#14130e"
+surface-3 = "#1f1d14"
+text = "#ffb000"
+text-2 = "#e09b00"
+muted = "#a87400"
+faint = "#6e4c00"
+accent = "#ff8c00"
+up = "#4af626"
+down = "#ff3b30"
+info = "#ffd166"
+neutral = "#c9a0ff"
+warn = "#ff8c00"
+
+[syntax]
+keyword = "#ff8c00"
+function = "#ffd166"
+string = "#4af626"
+number = "#ffe9a8"
+builtin = "#c9a0ff"

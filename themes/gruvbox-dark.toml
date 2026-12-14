@@ -1,0 +1,35 @@
+# Gruvbox Dark for Openwick.
+# Palette: Gruvbox by Pavel Pertsev (https://github.com/morhetz/gruvbox), MIT.
+format = 1
+
+[meta]
+id = "gruvbox-dark"
+name = "Gruvbox Dark"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Retro groove: warm, earthy colours on dark brown-grey."
+
+[ui]
+bg = "#1d2021"
+surface = "#282828"
+surface-2 = "#32302f"
+surface-3 = "#3c3836"
+text = "#ebdbb2"
+text-2 = "#d5c4a1"
+muted = "#a89984"
+faint = "#7c6f64"
+accent = "#fabd2f"
+up = "#b8bb26"
+down = "#fb4934"
+info = "#83a598"
+neutral = "#d3869b"
+warn = "#fe8019"
+
+[syntax]
+keyword = "#fb4934"
+function = "#b8bb26"
+string = "#8ec07c"
+number = "#d3869b"
+builtin = "#fe8019"

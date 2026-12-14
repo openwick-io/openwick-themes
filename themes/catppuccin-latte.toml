@@ -1,0 +1,35 @@
+# Catppuccin Latte for Openwick.
+# Palette: Catppuccin (https://catppuccin.com), MIT.
+format = 1
+
+[meta]
+id = "catppuccin-latte"
+name = "Catppuccin Latte"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Catppuccin's light flavour: warm pastels on soft white."
+
+[ui]
+bg = "#e6e9ef"
+surface = "#eff1f5"
+surface-2 = "#dce0e8"
+surface-3 = "#ccd0da"
+text = "#4c4f69"
+text-2 = "#5c5f77"
+muted = "#6c6f85"
+faint = "#8c8fa1"
+accent = "#8839ef"
+up = "#40a02b"
+down = "#d20f39"
+info = "#1e66f5"
+neutral = "#7287fd"
+warn = "#fe640b"
+
+[syntax]
+keyword = "#8839ef"
+function = "#1e66f5"
+string = "#40a02b"
+number = "#fe640b"
+builtin = "#179299"

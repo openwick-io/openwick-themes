@@ -1,0 +1,285 @@
+{
+  "format": 1,
+  "themes": [
+    {
+      "id": "catppuccin-frappe",
+      "name": "Catppuccin Frappé",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Catppuccin's muted, low-contrast dark flavour.",
+      "path": "themes/catppuccin-frappe.toml",
+      "sha256": "7d0ce22c7528cd2998a9495e52d6030bc5ab669253dcc056951618a387e602a3",
+      "bytes": 662,
+      "swatch": {
+        "bg": "#292c3c",
+        "surface": "#303446",
+        "text": "#c6d0f5",
+        "accent": "#ca9ee6",
+        "up": "#a6d189",
+        "down": "#e78284"
+      }
+    },
+    {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Catppuccin's light flavour: warm pastels on soft white.",
+      "path": "themes/catppuccin-latte.toml",
+      "sha256": "f41733a38c0f4e65ac5d9f0ec9e29a51e324a9819128dee0ed4313bf8bfca39f",
+      "bytes": 667,
+      "swatch": {
+        "bg": "#e6e9ef",
+        "surface": "#eff1f5",
+        "text": "#4c4f69",
+        "accent": "#8839ef",
+        "up": "#40a02b",
+        "down": "#d20f39"
+      }
+    },
+    {
+      "id": "catppuccin-macchiato",
+      "name": "Catppuccin Macchiato",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Catppuccin's medium-dark flavour with gentle contrast.",
+      "path": "themes/catppuccin-macchiato.toml",
+      "sha256": "6a6d21452c87fa85cf212261c7733194b7e88dc751e0be5b2ef478fb86009905",
+      "bytes": 677,
+      "swatch": {
+        "bg": "#1e2030",
+        "surface": "#24273a",
+        "text": "#cad3f5",
+        "accent": "#c6a0f6",
+        "up": "#a6da95",
+        "down": "#ed8796"
+      }
+    },
+    {
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "The darkest Catppuccin flavour: soft pastels on deep blue-grey.",
+      "path": "themes/catppuccin-mocha.toml",
+      "sha256": "6d0734b9e74a277dc47aeb44d48120b9f0bb931da4cfc9e3e02316a4bd194c86",
+      "bytes": 674,
+      "swatch": {
+        "bg": "#181825",
+        "surface": "#1e1e2e",
+        "text": "#cdd6f4",
+        "accent": "#cba6f7",
+        "up": "#a6e3a1",
+        "down": "#f38ba8"
+      }
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "The dark theme with vivid purple, pink and green.",
+      "path": "themes/dracula.toml",
+      "sha256": "1bdb044215724ab70d58995300348d02836d5bd7df7fbf94417fde3b21d6faf0",
+      "bytes": 632,
+      "swatch": {
+        "bg": "#21222c",
+        "surface": "#282a36",
+        "text": "#f8f8f2",
+        "accent": "#bd93f9",
+        "up": "#50fa7b",
+        "down": "#ff5555"
+      }
+    },
+    {
+      "id": "gruvbox-dark",
+      "name": "Gruvbox Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Retro groove: warm, earthy colours on dark brown-grey.",
+      "path": "themes/gruvbox-dark.toml",
+      "sha256": "7d025ac1784be67bd3f3ef5aa2218ef4ddf7605d6ba74da33cb344897a739dbe",
+      "bytes": 679,
+      "swatch": {
+        "bg": "#1d2021",
+        "surface": "#282828",
+        "text": "#ebdbb2",
+        "accent": "#fabd2f",
+        "up": "#b8bb26",
+        "down": "#fb4934"
+      }
+    },
+    {
+      "id": "gruvbox-light",
+      "name": "Gruvbox Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Retro groove: earthy ink on warm cream paper.",
+      "path": "themes/gruvbox-light.toml",
+      "sha256": "9af051414db7b1b8f74593acea8b33fbb0bd10a86d320714d43a9321ce2e1de7",
+      "bytes": 698,
+      "swatch": {
+        "bg": "#f2e5bc",
+        "surface": "#fbf1c7",
+        "text": "#3c3836",
+        "accent": "#d65d0e",
+        "up": "#79740e",
+        "down": "#9d0006"
+      }
+    },
+    {
+      "id": "high-contrast",
+      "name": "High Contrast",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "Apache-2.0",
+      "description": "Pure black and white with saturated signals, for maximum legibility.",
+      "path": "themes/high-contrast.toml",
+      "sha256": "a985e6d9adb01719fe8280d131e308534ae4c36de6f8f318e6822ce0e5019b21",
+      "bytes": 731,
+      "swatch": {
+        "bg": "#000000",
+        "surface": "#000000",
+        "text": "#ffffff",
+        "accent": "#ffd400",
+        "up": "#00e676",
+        "down": "#ff5252"
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "Apache-2.0",
+      "description": "Navy surfaces with teal and coral candles, the classic charting look.",
+      "path": "themes/midnight.toml",
+      "sha256": "b3651365aa5213294652c13c671bcb12725beeabc51859ee33890515725a6cd3",
+      "bytes": 687,
+      "swatch": {
+        "bg": "#0c0f17",
+        "surface": "#131722",
+        "text": "#d1d4dc",
+        "accent": "#2962ff",
+        "up": "#26a69a",
+        "down": "#ef5350"
+      }
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Arctic, north-bluish colours with frost accents.",
+      "path": "themes/nord.toml",
+      "sha256": "7d275f07f7c432210043137d25c1e0d3d1234df2313be5b7b7972693a36e7b6c",
+      "bytes": 620,
+      "swatch": {
+        "bg": "#2e3440",
+        "surface": "#3b4252",
+        "text": "#eceff4",
+        "accent": "#88c0d0",
+        "up": "#a3be8c",
+        "down": "#bf616a"
+      }
+    },
+    {
+      "id": "solarized-dark",
+      "name": "Solarized Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Precision colours on deep teal, tuned for low eye strain.",
+      "path": "themes/solarized-dark.toml",
+      "sha256": "b7d96b82ab0c4d0ee2035f9fdd903a0b0bd7d63b4f08dea924736be8717b39b6",
+      "bytes": 719,
+      "swatch": {
+        "bg": "#002b36",
+        "surface": "#073642",
+        "text": "#93a1a1",
+        "accent": "#268bd2",
+        "up": "#859900",
+        "down": "#dc322f"
+      }
+    },
+    {
+      "id": "solarized-light",
+      "name": "Solarized Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Precision colours on warm paper, tuned for low eye strain.",
+      "path": "themes/solarized-light.toml",
+      "sha256": "3c18d5115ffd74deb68e6bab140ff899033d7000226a0f966620df8fbddf8d20",
+      "bytes": 748,
+      "swatch": {
+        "bg": "#eee8d5",
+        "surface": "#fdf6e3",
+        "text": "#073642",
+        "accent": "#268bd2",
+        "up": "#5f7a00",
+        "down": "#dc322f"
+      }
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "Apache-2.0",
+      "description": "Amber phosphor on black, after the trading terminals of the eighties.",
+      "path": "themes/terminal.toml",
+      "sha256": "43c6fdf6a383fa0abf5256a47f1cfb8ecea58ae79f50d881520fa038a643b935",
+      "bytes": 640,
+      "swatch": {
+        "bg": "#000000",
+        "surface": "#0a0a08",
+        "text": "#ffb000",
+        "accent": "#ff8c00",
+        "up": "#4af626",
+        "down": "#ff3b30"
+      }
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Downtown Tokyo at night: deep indigo with neon blue and magenta.",
+      "path": "themes/tokyo-night.toml",
+      "sha256": "1f01d1ab8b2bcef19d9f3f82a33ba5e3599090607b6f54fc64950051dc9949da",
+      "bytes": 697,
+      "swatch": {
+        "bg": "#16161e",
+        "surface": "#1a1b26",
+        "text": "#c0caf5",
+        "accent": "#7aa2f7",
+        "up": "#9ece6a",
+        "down": "#f7768e"
+      }
+    }
+  ]
+}

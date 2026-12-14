@@ -1,0 +1,36 @@
+# Gruvbox Light for Openwick.
+# Palette: Gruvbox by Pavel Pertsev (https://github.com/morhetz/gruvbox), MIT.
+format = 1
+
+[meta]
+id = "gruvbox-light"
+name = "Gruvbox Light"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Retro groove: earthy ink on warm cream paper."
+
+[ui]
+bg = "#f2e5bc"
+surface = "#fbf1c7"
+surface-2 = "#ebdbb2"
+surface-3 = "#d5c4a1"
+text = "#3c3836"
+text-2 = "#504945"
+muted = "#665c54"
+faint = "#928374"
+accent = "#d65d0e"
+up = "#79740e"
+down = "#9d0006"
+info = "#076678"
+neutral = "#8f3f71"
+warn = "#af3a03"
+accent-text = "#af3a03"
+
+[syntax]
+keyword = "#9d0006"
+function = "#79740e"
+string = "#427b58"
+number = "#8f3f71"
+builtin = "#af3a03"

@@ -1,0 +1,35 @@
+# Dracula for Openwick.
+# Palette: Dracula (https://draculatheme.com), MIT.
+format = 1
+
+[meta]
+id = "dracula"
+name = "Dracula"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "The dark theme with vivid purple, pink and green."
+
+[ui]
+bg = "#21222c"
+surface = "#282a36"
+surface-2 = "#343746"
+surface-3 = "#44475a"
+text = "#f8f8f2"
+text-2 = "#d7d8de"
+muted = "#9ea8c7"
+faint = "#6272a4"
+accent = "#bd93f9"
+up = "#50fa7b"
+down = "#ff5555"
+info = "#8be9fd"
+neutral = "#ff79c6"
+warn = "#ffb86c"
+
+[syntax]
+keyword = "#ff79c6"
+function = "#50fa7b"
+string = "#f1fa8c"
+number = "#bd93f9"
+builtin = "#8be9fd"

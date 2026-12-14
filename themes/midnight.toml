@@ -1,0 +1,37 @@
+# Midnight for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "midnight"
+name = "Midnight"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "Apache-2.0"
+description = "Navy surfaces with teal and coral candles, the classic charting look."
+
+[ui]
+bg = "#0c0f17"
+surface = "#131722"
+surface-2 = "#1c2030"
+surface-3 = "#2a2e39"
+text = "#d1d4dc"
+text-2 = "#b2b5be"
+muted = "#787b86"
+faint = "#50535e"
+accent = "#2962ff"
+up = "#26a69a"
+down = "#ef5350"
+info = "#5b9cf6"
+neutral = "#ab47bc"
+warn = "#f7931a"
+accent-ink = "#ffffff"
+accent-text = "#5b9cf6"
+
+[syntax]
+keyword = "#ab47bc"
+function = "#5b9cf6"
+string = "#26a69a"
+number = "#f7931a"
+builtin = "#4dd0e1"
