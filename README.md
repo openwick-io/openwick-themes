@@ -6,7 +6,7 @@
 <!-- count -->14 themes<!-- /count -->, one TOML file each. A theme holds colours and nothing else.
 
 [![CI](https://github.com/openwick-io/openwick-themes/actions/workflows/ci.yml/badge.svg)](https://github.com/openwick-io/openwick-themes/actions/workflows/ci.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 
 </div>
 
@@ -21,7 +21,7 @@ the whole app: panels, text, candles, the chart and the script editor.
 - **Colours only.** A value is a hex or `rgba()` colour. A theme cannot carry CSS, fonts, URLs or code.
 - **Verified downloads.** `index.json` lists a SHA-256 for every theme; the app rejects a download that does not match.
 - **Checked for legibility.** CI rejects a theme whose text has less than 4.5:1 contrast on its background.
-- **Open source.** Apache-2.0; each theme states its own license in `[meta]`.
+- **Open source.** AGPL-3.0; each theme states its own license in `[meta]`.
 
 ## Themes
 
@@ -95,5 +95,5 @@ New themes and fixes are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-The repository is licensed under [Apache-2.0](LICENSE). Each theme names its own license in `[meta]`; themes that
+Copyright (C) 2026 Elias Gottsbacher. The repository is licensed under the [GNU Affero General Public License, version 3](LICENSE) only. Everything published before the change to this license stays under Apache-2.0. Each theme names its own license in `[meta]`; themes that
 port an existing palette credit it in the comment at the top of the file.

@@ -8,7 +8,7 @@ name = "Terminal"
 base = "dark"
 version = "1.0.0"
 author = "openwick"
-license = "Apache-2.0"
+license = "AGPL-3.0-only"
 description = "Amber phosphor on black, after the trading terminals of the eighties."
 
 [ui]
