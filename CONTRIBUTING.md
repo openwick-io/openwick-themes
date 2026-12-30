@@ -17,7 +17,16 @@ least 4.5:1, and a `base` that matches the background. The build also warns when
 to see on `surface`.
 
 When a theme ports an existing palette, name the palette, its source and its license in a comment at the top of the
-file. The `license` in `[meta]` must be an OSI-approved license that the palette's license allows. By contributing
-you agree that your contribution is licensed under the license in its `[meta]` (MIT or Apache-2.0 recommended).
+file. The `license` in `[meta]` must be an OSI-approved license that the palette's license allows. MIT or AGPL-3.0-only is recommended.
+
+By opening a pull request you agree that:
+
+- you wrote the contribution yourself, or have the right to submit it,
+- it is licensed under the license in its `[meta]`, and everything else under the [GNU AGPL, version 3 only](LICENSE),
+- Elias Gottsbacher, the owner of Openwick, may also use it and license it to others under different terms, including
+  commercial ones. This right is worldwide, free of charge, permanent and covers copyright and your patents that the
+  contribution uses.
+
+You keep the copyright to your work.
 
 See [docs/INDEX.md](docs/INDEX.md) for how the index works.

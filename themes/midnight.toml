@@ -8,7 +8,7 @@ name = "Midnight"
 base = "dark"
 version = "1.0.0"
 author = "openwick"
-license = "Apache-2.0"
+license = "AGPL-3.0-only"
 description = "Navy surfaces with teal and coral candles, the classic charting look."
 
 [ui]
