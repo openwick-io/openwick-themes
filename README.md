@@ -3,7 +3,7 @@
 # Openwick Themes
 
 **Free, open-source colour themes for the Openwick charting app.**<br>
-<!-- count -->14 themes<!-- /count -->, one TOML file each. A theme holds colours and nothing else.
+<!-- count -->52 themes<!-- /count -->, one TOML file each. A theme holds colours and nothing else.
 
 [![CI](https://github.com/openwick-io/openwick-themes/actions/workflows/ci.yml/badge.svg)](https://github.com/openwick-io/openwick-themes/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
@@ -29,20 +29,58 @@ the whole app: panels, text, candles, the chart and the script editor.
 
 | Preview | Theme |
 |---|---|
+| <img src="previews/ayu-dark.svg" width="240" alt="Ayu Dark"> | **[Ayu Dark](themes/ayu-dark.toml)**<br>dark · `ayu-dark`<br>Bright, warm colours on a very dark blue-black. |
+| <img src="previews/ayu-light.svg" width="240" alt="Ayu Light"> | **[Ayu Light](themes/ayu-light.toml)**<br>light · `ayu-light`<br>Ayu at noon: fresh orange and green on near-white. |
+| <img src="previews/ayu-mirage.svg" width="240" alt="Ayu Mirage"> | **[Ayu Mirage](themes/ayu-mirage.toml)**<br>dark · `ayu-mirage`<br>Ayu at dusk: soft pastels on blue-grey. |
+| <img src="previews/blueprint.svg" width="240" alt="Blueprint"> | **[Blueprint](themes/blueprint.toml)**<br>dark · `blueprint`<br>An architect's drawing: white and sky blue lines on drafting blue. |
+| <img src="previews/broadsheet.svg" width="240" alt="Broadsheet"> | **[Broadsheet](themes/broadsheet.toml)**<br>light · `broadsheet`<br>The financial pages: dark ink, claret and bottle green on salmon paper. |
 | <img src="previews/catppuccin-frappe.svg" width="240" alt="Catppuccin Frappé"> | **[Catppuccin Frappé](themes/catppuccin-frappe.toml)**<br>dark · `catppuccin-frappe`<br>Catppuccin's muted, low-contrast dark flavour. |
 | <img src="previews/catppuccin-latte.svg" width="240" alt="Catppuccin Latte"> | **[Catppuccin Latte](themes/catppuccin-latte.toml)**<br>light · `catppuccin-latte`<br>Catppuccin's light flavour: warm pastels on soft white. |
 | <img src="previews/catppuccin-macchiato.svg" width="240" alt="Catppuccin Macchiato"> | **[Catppuccin Macchiato](themes/catppuccin-macchiato.toml)**<br>dark · `catppuccin-macchiato`<br>Catppuccin's medium-dark flavour with gentle contrast. |
 | <img src="previews/catppuccin-mocha.svg" width="240" alt="Catppuccin Mocha"> | **[Catppuccin Mocha](themes/catppuccin-mocha.toml)**<br>dark · `catppuccin-mocha`<br>The darkest Catppuccin flavour: soft pastels on deep blue-grey. |
+| <img src="previews/clearwick-dark.svg" width="240" alt="Clearwick Dark"> | **[Clearwick Dark](themes/clearwick-dark.toml)**<br>dark · `clearwick-dark`<br>Made for colour-blind eyes: blue candles rise, orange candles fall. |
+| <img src="previews/clearwick-light.svg" width="240" alt="Clearwick Light"> | **[Clearwick Light](themes/clearwick-light.toml)**<br>light · `clearwick-light`<br>Made for colour-blind eyes, on white: blue candles rise, orange candles fall. |
 | <img src="previews/dracula.svg" width="240" alt="Dracula"> | **[Dracula](themes/dracula.toml)**<br>dark · `dracula`<br>The dark theme with vivid purple, pink and green. |
+| <img src="previews/emberwick.svg" width="240" alt="Emberwick"> | **[Emberwick](themes/emberwick.toml)**<br>dark · `emberwick`<br>The last glow of a fire: golden candles that fade to ember red, on warm charcoal. |
+| <img src="previews/espresso.svg" width="240" alt="Espresso"> | **[Espresso](themes/espresso.toml)**<br>dark · `espresso`<br>A dark roast: crema, caramel and sage on coffee brown. |
+| <img src="previews/everforest-dark.svg" width="240" alt="Everforest Dark"> | **[Everforest Dark](themes/everforest-dark.toml)**<br>dark · `everforest-dark`<br>A calm forest: warm cream text on green-grey. |
+| <img src="previews/everforest-light.svg" width="240" alt="Everforest Light"> | **[Everforest Light](themes/everforest-light.toml)**<br>light · `everforest-light`<br>The forest by day: leaf green on warm cream. |
+| <img src="previews/flexoki-dark.svg" width="240" alt="Flexoki Dark"> | **[Flexoki Dark](themes/flexoki-dark.toml)**<br>dark · `flexoki-dark`<br>Inky colours made for reading, on warm black. |
+| <img src="previews/flexoki-light.svg" width="240" alt="Flexoki Light"> | **[Flexoki Light](themes/flexoki-light.toml)**<br>light · `flexoki-light`<br>Inky colours made for reading, on warm paper. |
+| <img src="previews/frostwick.svg" width="240" alt="Frostwick"> | **[Frostwick](themes/frostwick.toml)**<br>light · `frostwick`<br>A clear winter morning: glacier blue and berry red on ice. |
+| <img src="previews/graphite.svg" width="240" alt="Graphite"> | **[Graphite](themes/graphite.toml)**<br>dark · `graphite`<br>No colour at all: white candles rise, grey candles fall. |
 | <img src="previews/gruvbox-dark.svg" width="240" alt="Gruvbox Dark"> | **[Gruvbox Dark](themes/gruvbox-dark.toml)**<br>dark · `gruvbox-dark`<br>Retro groove: warm, earthy colours on dark brown-grey. |
 | <img src="previews/gruvbox-light.svg" width="240" alt="Gruvbox Light"> | **[Gruvbox Light](themes/gruvbox-light.toml)**<br>light · `gruvbox-light`<br>Retro groove: earthy ink on warm cream paper. |
 | <img src="previews/high-contrast.svg" width="240" alt="High Contrast"> | **[High Contrast](themes/high-contrast.toml)**<br>dark · `high-contrast`<br>Pure black and white with saturated signals, for maximum legibility. |
+| <img src="previews/horizon.svg" width="240" alt="Horizon"> | **[Horizon](themes/horizon.toml)**<br>dark · `horizon`<br>A warm evening sky: coral, apricot and mint on dusky blue. |
+| <img src="previews/kanagawa-dragon.svg" width="240" alt="Kanagawa Dragon"> | **[Kanagawa Dragon](themes/kanagawa-dragon.toml)**<br>dark · `kanagawa-dragon`<br>Kanagawa for late nights: near-black ink and dusty colours. |
+| <img src="previews/kanagawa-lotus.svg" width="240" alt="Kanagawa Lotus"> | **[Kanagawa Lotus](themes/kanagawa-lotus.toml)**<br>light · `kanagawa-lotus`<br>Kanagawa by daylight: violet ink on aged yellow paper. |
+| <img src="previews/kanagawa-wave.svg" width="240" alt="Kanagawa Wave"> | **[Kanagawa Wave](themes/kanagawa-wave.toml)**<br>dark · `kanagawa-wave`<br>After Hokusai's great wave: ink blue with washed paper tones. |
+| <img src="previews/matcha.svg" width="240" alt="Matcha"> | **[Matcha](themes/matcha.toml)**<br>light · `matcha`<br>Green tea and cream, with a hint of red bean. |
 | <img src="previews/midnight.svg" width="240" alt="Midnight"> | **[Midnight](themes/midnight.toml)**<br>dark · `midnight`<br>Navy surfaces with teal and coral candles, the classic charting look. |
+| <img src="previews/mosswick.svg" width="240" alt="Mosswick"> | **[Mosswick](themes/mosswick.toml)**<br>dark · `mosswick`<br>A forest floor after rain: moss green and terracotta on dark pine. |
+| <img src="previews/mulberry.svg" width="240" alt="Mulberry"> | **[Mulberry](themes/mulberry.toml)**<br>dark · `mulberry`<br>Velvet and berries: rose gold and orchid on deep wine. |
+| <img src="previews/neonwick.svg" width="240" alt="Neonwick"> | **[Neonwick](themes/neonwick.toml)**<br>dark · `neonwick`<br>Neon signs in the rain: electric cyan against hot pink on violet black. |
+| <img src="previews/newsprint.svg" width="240" alt="Newsprint"> | **[Newsprint](themes/newsprint.toml)**<br>light · `newsprint`<br>Black ink on grey paper: hollow-looking rises, solid black falls. |
+| <img src="previews/night-owl.svg" width="240" alt="Night Owl"> | **[Night Owl](themes/night-owl.toml)**<br>dark · `night-owl`<br>For night owls: deep ocean navy with clear, accessible colours. |
 | <img src="previews/nord.svg" width="240" alt="Nord"> | **[Nord](themes/nord.toml)**<br>dark · `nord`<br>Arctic, north-bluish colours with frost accents. |
+| <img src="previews/one-dark.svg" width="240" alt="One Dark"> | **[One Dark](themes/one-dark.toml)**<br>dark · `one-dark`<br>The Atom classic: balanced colours on slate grey. |
+| <img src="previews/one-light.svg" width="240" alt="One Light"> | **[One Light](themes/one-light.toml)**<br>light · `one-light`<br>The light side of Atom: clear colours on clean grey. |
+| <img src="previews/oxocarbon.svg" width="240" alt="Oxocarbon"> | **[Oxocarbon](themes/oxocarbon.toml)**<br>dark · `oxocarbon`<br>After IBM's Carbon: industrial grey with electric pink, teal and blue. |
+| <img src="previews/petalwick.svg" width="240" alt="Petalwick"> | **[Petalwick](themes/petalwick.toml)**<br>light · `petalwick`<br>Cherry blossom over soft pink paper, with leaf green for the rises. |
+| <img src="previews/phosphor.svg" width="240" alt="Phosphor"> | **[Phosphor](themes/phosphor.toml)**<br>dark · `phosphor`<br>A green monitor in a dark room: bright and dim phosphor, and nothing else. |
+| <img src="previews/poimandres.svg" width="240" alt="Poimandres"> | **[Poimandres](themes/poimandres.toml)**<br>dark · `poimandres`<br>Calm blue haze with a single bright mint. |
+| <img src="previews/rose-pine.svg" width="240" alt="Rosé Pine"> | **[Rosé Pine](themes/rose-pine.toml)**<br>dark · `rose-pine`<br>Soho vibes: muted plum with rose, gold and foam. |
+| <img src="previews/rose-pine-dawn.svg" width="240" alt="Rosé Pine Dawn"> | **[Rosé Pine Dawn](themes/rose-pine-dawn.toml)**<br>light · `rose-pine-dawn`<br>Rosé Pine in the morning: soft ink on warm, pale rose paper. |
 | <img src="previews/solarized-dark.svg" width="240" alt="Solarized Dark"> | **[Solarized Dark](themes/solarized-dark.toml)**<br>dark · `solarized-dark`<br>Precision colours on deep teal, tuned for low eye strain. |
 | <img src="previews/solarized-light.svg" width="240" alt="Solarized Light"> | **[Solarized Light](themes/solarized-light.toml)**<br>light · `solarized-light`<br>Precision colours on warm paper, tuned for low eye strain. |
+| <img src="previews/synthwave-84.svg" width="240" alt="Synthwave '84"> | **[Synthwave '84](themes/synthwave-84.toml)**<br>dark · `synthwave-84`<br>Neon sunset over a purple grid, straight from the eighties. |
 | <img src="previews/terminal.svg" width="240" alt="Terminal"> | **[Terminal](themes/terminal.toml)**<br>dark · `terminal`<br>Amber phosphor on black, after the trading terminals of the eighties. |
+| <img src="previews/tidewick.svg" width="240" alt="Tidewick"> | **[Tidewick](themes/tidewick.toml)**<br>dark · `tidewick`<br>Deep sea at night: glowing plankton green and coral in dark teal water. |
 | <img src="previews/tokyo-night.svg" width="240" alt="Tokyo Night"> | **[Tokyo Night](themes/tokyo-night.toml)**<br>dark · `tokyo-night`<br>Downtown Tokyo at night: deep indigo with neon blue and magenta. |
+| <img src="previews/vesper.svg" width="240" alt="Vesper"> | **[Vesper](themes/vesper.toml)**<br>dark · `vesper`<br>Almost no colour: peach and mint on black. |
+| <img src="previews/voidwick.svg" width="240" alt="Voidwick"> | **[Voidwick](themes/voidwick.toml)**<br>dark · `voidwick`<br>True black for OLED screens, with calm grey text and soft candles. |
+| <img src="previews/wisteria.svg" width="240" alt="Wisteria"> | **[Wisteria](themes/wisteria.toml)**<br>light · `wisteria`<br>Lilac shade on a spring day: violet ink on pale lavender. |
 
 <!-- themes-table:end -->
 

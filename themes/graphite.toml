@@ -1,0 +1,35 @@
+# Graphite for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "graphite"
+name = "Graphite"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "No colour at all: white candles rise, grey candles fall."
+
+[ui]
+bg = "#111112"
+surface = "#19191b"
+surface-2 = "#232326"
+surface-3 = "#313135"
+text = "#ededef"
+text-2 = "#cacace"
+muted = "#929298"
+faint = "#6b6b71"
+accent = "#e4e4e7"
+up = "#f4f4f5"
+down = "#78787f"
+info = "#b4b4bb"
+neutral = "#a1a1a9"
+warn = "#cfcfd4"
+
+[syntax]
+keyword = "#f4f4f5"
+function = "#cacace"
+string = "#a1a1a9"
+number = "#e4e4e7"
+builtin = "#b4b4bb"

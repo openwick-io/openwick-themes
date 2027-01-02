@@ -1,0 +1,35 @@
+# Espresso for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "espresso"
+name = "Espresso"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "A dark roast: crema, caramel and sage on coffee brown."
+
+[ui]
+bg = "#1a120e"
+surface = "#241a15"
+surface-2 = "#30241d"
+surface-3 = "#413229"
+text = "#f0e4d6"
+text-2 = "#d6c3b0"
+muted = "#a8917e"
+faint = "#7d6a5b"
+accent = "#d9a066"
+up = "#a8b878"
+down = "#d0705a"
+info = "#8fb0b0"
+neutral = "#c39bb0"
+warn = "#e0b878"
+
+[syntax]
+keyword = "#d9a066"
+function = "#e0b878"
+string = "#a8b878"
+number = "#d0705a"
+builtin = "#8fb0b0"

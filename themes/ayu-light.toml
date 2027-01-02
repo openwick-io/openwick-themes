@@ -1,0 +1,37 @@
+# Ayu Light for Openwick.
+# Palette: Ayu (https://github.com/ayu-theme/ayu-colors), MIT.
+format = 1
+
+[meta]
+id = "ayu-light"
+name = "Ayu Light"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Ayu at noon: fresh orange and green on near-white."
+
+[ui]
+bg = "#f0f2f4"
+surface = "#fcfcfc"
+surface-2 = "#f3f4f5"
+surface-3 = "#e6e8eb"
+text = "#454a50"
+text-2 = "#5c6166"
+muted = "#787b80"
+faint = "#a0a4a9"
+accent = "#dd6e08"
+up = "#5f8000"
+down = "#e25050"
+info = "#2f8fd6"
+neutral = "#a37acc"
+warn = "#cc8a00"
+accent-ink = "#ffffff"
+accent-text = "#b85a05"
+
+[syntax]
+keyword = "#cf6a12"
+function = "#b37a00"
+string = "#5f8000"
+number = "#9565c4"
+builtin = "#2b8f6e"

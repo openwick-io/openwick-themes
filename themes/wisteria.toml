@@ -1,0 +1,36 @@
+# Wisteria for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "wisteria"
+name = "Wisteria"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Lilac shade on a spring day: violet ink on pale lavender."
+
+[ui]
+bg = "#e9e4f5"
+surface = "#faf8ff"
+surface-2 = "#f1edfa"
+surface-3 = "#dcd4ee"
+text = "#2f2747"
+text-2 = "#50466e"
+muted = "#766c94"
+faint = "#a49bbd"
+accent = "#7350c4"
+up = "#2f8a78"
+down = "#c9447a"
+info = "#3f74cc"
+neutral = "#9a4fc0"
+warn = "#b3761f"
+accent-ink = "#ffffff"
+
+[syntax]
+keyword = "#7350c4"
+function = "#3f74cc"
+string = "#2f8a78"
+number = "#b3661f"
+builtin = "#c9447a"

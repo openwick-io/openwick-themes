@@ -1,0 +1,36 @@
+# Flexoki Light for Openwick.
+# Palette: Flexoki by Steph Ango (https://stephango.com/flexoki), MIT.
+format = 1
+
+[meta]
+id = "flexoki-light"
+name = "Flexoki Light"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Inky colours made for reading, on warm paper."
+
+[ui]
+bg = "#f2f0e5"
+surface = "#fffcf0"
+surface-2 = "#f2f0e5"
+surface-3 = "#e6e4d9"
+text = "#100f0f"
+text-2 = "#343331"
+muted = "#6f6e69"
+faint = "#9f9d96"
+accent = "#24837b"
+up = "#66800b"
+down = "#af3029"
+info = "#205ea6"
+neutral = "#5e409d"
+warn = "#ad8301"
+accent-ink = "#fffcf0"
+
+[syntax]
+keyword = "#66800b"
+function = "#bc5215"
+string = "#24837b"
+number = "#5e409d"
+builtin = "#a02f6f"

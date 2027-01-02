@@ -1,0 +1,35 @@
+# Ayu Mirage for Openwick.
+# Palette: Ayu (https://github.com/ayu-theme/ayu-colors), MIT.
+format = 1
+
+[meta]
+id = "ayu-mirage"
+name = "Ayu Mirage"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Ayu at dusk: soft pastels on blue-grey."
+
+[ui]
+bg = "#1a1f29"
+surface = "#242936"
+surface-2 = "#2b3140"
+surface-3 = "#363d4d"
+text = "#d9d7ce"
+text-2 = "#cccac2"
+muted = "#969dab"
+faint = "#707a8c"
+accent = "#ffcc66"
+up = "#d5ff80"
+down = "#f28779"
+info = "#73d0ff"
+neutral = "#dfbfff"
+warn = "#ffad66"
+
+[syntax]
+keyword = "#ffad66"
+function = "#ffd173"
+string = "#d5ff80"
+number = "#dfbfff"
+builtin = "#95e6cb"

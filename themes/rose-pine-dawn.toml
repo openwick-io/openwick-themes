@@ -1,0 +1,37 @@
+# Rosé Pine Dawn for Openwick.
+# Palette: Rosé Pine (https://rosepinetheme.com), MIT.
+format = 1
+
+[meta]
+id = "rose-pine-dawn"
+name = "Rosé Pine Dawn"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Rosé Pine in the morning: soft ink on warm, pale rose paper."
+
+[ui]
+bg = "#f2e9e1"
+surface = "#fffaf3"
+surface-2 = "#f4ede8"
+surface-3 = "#dfdad9"
+text = "#464261"
+text-2 = "#575279"
+muted = "#797593"
+faint = "#9893a5"
+accent = "#b4637a"
+up = "#286983"
+down = "#b4637a"
+info = "#56949f"
+neutral = "#907aa9"
+warn = "#c4801f"
+accent-ink = "#fffaf3"
+accent-text = "#a3536a"
+
+[syntax]
+keyword = "#286983"
+function = "#b4637a"
+string = "#a8651c"
+number = "#907aa9"
+builtin = "#3f7f8a"

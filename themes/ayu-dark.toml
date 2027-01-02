@@ -1,0 +1,35 @@
+# Ayu Dark for Openwick.
+# Palette: Ayu (https://github.com/ayu-theme/ayu-colors), MIT.
+format = 1
+
+[meta]
+id = "ayu-dark"
+name = "Ayu Dark"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Bright, warm colours on a very dark blue-black."
+
+[ui]
+bg = "#0a0d13"
+surface = "#10141c"
+surface-2 = "#161a24"
+surface-3 = "#1f2430"
+text = "#d4d1ca"
+text-2 = "#bfbdb6"
+muted = "#8a919c"
+faint = "#5a6673"
+accent = "#e6b450"
+up = "#aad94c"
+down = "#f07178"
+info = "#59c2ff"
+neutral = "#d2a6ff"
+warn = "#ff8f40"
+
+[syntax]
+keyword = "#ff8f40"
+function = "#ffb454"
+string = "#aad94c"
+number = "#d2a6ff"
+builtin = "#95e6cb"

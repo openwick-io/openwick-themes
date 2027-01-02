@@ -1,0 +1,35 @@
+# Oxocarbon for Openwick.
+# Palette: Oxocarbon by Nyoom Engineering (https://github.com/nyoom-engineering/oxocarbon.nvim), MIT.
+format = 1
+
+[meta]
+id = "oxocarbon"
+name = "Oxocarbon"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "After IBM's Carbon: industrial grey with electric pink, teal and blue."
+
+[ui]
+bg = "#0c0c0c"
+surface = "#161616"
+surface-2 = "#262626"
+surface-3 = "#393939"
+text = "#f2f4f8"
+text-2 = "#dde1e6"
+muted = "#a2a9b0"
+faint = "#6f6f6f"
+accent = "#78a9ff"
+up = "#42be65"
+down = "#ee5396"
+info = "#33b1ff"
+neutral = "#be95ff"
+warn = "#ff7eb6"
+
+[syntax]
+keyword = "#78a9ff"
+function = "#ff7eb6"
+string = "#be95ff"
+number = "#82cfff"
+builtin = "#3ddbd9"

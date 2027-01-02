@@ -1,0 +1,36 @@
+# Matcha for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "matcha"
+name = "Matcha"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Green tea and cream, with a hint of red bean."
+
+[ui]
+bg = "#e4ead3"
+surface = "#f7f9ec"
+surface-2 = "#edf1de"
+surface-3 = "#d8e0c4"
+text = "#2c3724"
+text-2 = "#4a573f"
+muted = "#6d7a60"
+faint = "#9aa68c"
+accent = "#5b7f2e"
+up = "#4e8a3a"
+down = "#b04a4f"
+info = "#3b7f86"
+neutral = "#86609a"
+warn = "#b58420"
+accent-ink = "#f7f9ec"
+
+[syntax]
+keyword = "#86609a"
+function = "#5b7f2e"
+string = "#3b7f86"
+number = "#a8641e"
+builtin = "#b04a4f"

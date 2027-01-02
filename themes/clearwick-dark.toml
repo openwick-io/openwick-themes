@@ -1,0 +1,35 @@
+# Clearwick Dark for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "clearwick-dark"
+name = "Clearwick Dark"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Made for colour-blind eyes: blue candles rise, orange candles fall."
+
+[ui]
+bg = "#0e1116"
+surface = "#161a21"
+surface-2 = "#1f252e"
+surface-3 = "#2c343f"
+text = "#eef1f5"
+text-2 = "#cbd2db"
+muted = "#949eab"
+faint = "#6b7582"
+accent = "#f0e442"
+up = "#56b4e9"
+down = "#e8862e"
+info = "#56b4e9"
+neutral = "#cc79a7"
+warn = "#f0e442"
+
+[syntax]
+keyword = "#cc79a7"
+function = "#56b4e9"
+string = "#f0e442"
+number = "#e8862e"
+builtin = "#3fbf9a"

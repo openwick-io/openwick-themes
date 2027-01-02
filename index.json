@@ -2,6 +2,106 @@
   "format": 1,
   "themes": [
     {
+      "id": "ayu-dark",
+      "name": "Ayu Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Bright, warm colours on a very dark blue-black.",
+      "path": "themes/ayu-dark.toml",
+      "sha256": "6ee1ced1355a3553f5c9bde81d21866d8775fed5ee8ed5f61eb11f429d00bb8f",
+      "bytes": 644,
+      "swatch": {
+        "bg": "#0a0d13",
+        "surface": "#10141c",
+        "text": "#d4d1ca",
+        "accent": "#e6b450",
+        "up": "#aad94c",
+        "down": "#f07178"
+      }
+    },
+    {
+      "id": "ayu-light",
+      "name": "Ayu Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Ayu at noon: fresh orange and green on near-white.",
+      "path": "themes/ayu-light.toml",
+      "sha256": "df440f3a60875d38ac022bd614976aa2c4bfa4ac872425d336808ecdcb9ac5e4",
+      "bytes": 698,
+      "swatch": {
+        "bg": "#f0f2f4",
+        "surface": "#fcfcfc",
+        "text": "#454a50",
+        "accent": "#dd6e08",
+        "up": "#5f8000",
+        "down": "#e25050"
+      }
+    },
+    {
+      "id": "ayu-mirage",
+      "name": "Ayu Mirage",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Ayu at dusk: soft pastels on blue-grey.",
+      "path": "themes/ayu-mirage.toml",
+      "sha256": "cbabc12e527cae86f6b457f921d6fe351ff2302eebaa0bd79a5f54094954dfc8",
+      "bytes": 642,
+      "swatch": {
+        "bg": "#1a1f29",
+        "surface": "#242936",
+        "text": "#d9d7ce",
+        "accent": "#ffcc66",
+        "up": "#d5ff80",
+        "down": "#f28779"
+      }
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "An architect's drawing: white and sky blue lines on drafting blue.",
+      "path": "themes/blueprint.toml",
+      "sha256": "d65865f10eb5e192f9d7d561e1a329472bb77548c4ee699d7a55b23245273677",
+      "bytes": 750,
+      "swatch": {
+        "bg": "#0b2a55",
+        "surface": "#103468",
+        "text": "#f2f7ff",
+        "accent": "#ffd166",
+        "up": "#ffffff",
+        "down": "#6fb1ff"
+      }
+    },
+    {
+      "id": "broadsheet",
+      "name": "Broadsheet",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "The financial pages: dark ink, claret and bottle green on salmon paper.",
+      "path": "themes/broadsheet.toml",
+      "sha256": "f7c45fbd3c193db28322f99e56c6bc7169aa70f847fbe0a1f877955d0d836c86",
+      "bytes": 675,
+      "swatch": {
+        "bg": "#f5dfcb",
+        "surface": "#fff1e5",
+        "text": "#2b2320",
+        "accent": "#8f1d3f",
+        "up": "#1f6f5c",
+        "down": "#b3262e"
+      }
+    },
+    {
       "id": "catppuccin-frappe",
       "name": "Catppuccin Frappé",
       "base": "dark",
@@ -82,6 +182,46 @@
       }
     },
     {
+      "id": "clearwick-dark",
+      "name": "Clearwick Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Made for colour-blind eyes: blue candles rise, orange candles fall.",
+      "path": "themes/clearwick-dark.toml",
+      "sha256": "ac1eaaf2dad8c25201f5c8b430b69f92a1c6c8cdce1c6b316ea2be6d18a040f0",
+      "bytes": 659,
+      "swatch": {
+        "bg": "#0e1116",
+        "surface": "#161a21",
+        "text": "#eef1f5",
+        "accent": "#f0e442",
+        "up": "#56b4e9",
+        "down": "#e8862e"
+      }
+    },
+    {
+      "id": "clearwick-light",
+      "name": "Clearwick Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Made for colour-blind eyes, on white: blue candles rise, orange candles fall.",
+      "path": "themes/clearwick-light.toml",
+      "sha256": "cb3ab1987509b08167684c1c05ae985d10b753e1bfa975c373005e29198920fe",
+      "bytes": 696,
+      "swatch": {
+        "bg": "#eef0f3",
+        "surface": "#ffffff",
+        "text": "#16191d",
+        "accent": "#0072b2",
+        "up": "#0072b2",
+        "down": "#d55e00"
+      }
+    },
+    {
       "id": "dracula",
       "name": "Dracula",
       "base": "dark",
@@ -99,6 +239,166 @@
         "accent": "#bd93f9",
         "up": "#50fa7b",
         "down": "#ff5555"
+      }
+    },
+    {
+      "id": "emberwick",
+      "name": "Emberwick",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "The last glow of a fire: golden candles that fade to ember red, on warm charcoal.",
+      "path": "themes/emberwick.toml",
+      "sha256": "a716ca6db78e35266386fa709f486424a517fde80427aac5b152fe804438d9a9",
+      "bytes": 658,
+      "swatch": {
+        "bg": "#120c09",
+        "surface": "#1b1310",
+        "text": "#f6e7d8",
+        "accent": "#ff8a3d",
+        "up": "#ffc05c",
+        "down": "#c9472f"
+      }
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "A dark roast: crema, caramel and sage on coffee brown.",
+      "path": "themes/espresso.toml",
+      "sha256": "22b6483f622b5cb6e095fa6247737cfe7a720b07be6c8936a6f6cc7176577139",
+      "bytes": 628,
+      "swatch": {
+        "bg": "#1a120e",
+        "surface": "#241a15",
+        "text": "#f0e4d6",
+        "accent": "#d9a066",
+        "up": "#a8b878",
+        "down": "#d0705a"
+      }
+    },
+    {
+      "id": "everforest-dark",
+      "name": "Everforest Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "A calm forest: warm cream text on green-grey.",
+      "path": "themes/everforest-dark.toml",
+      "sha256": "bf4434e439199f96d4d89bd5715f7b487208cfb386d4a41597493a4cce86dd48",
+      "bytes": 684,
+      "swatch": {
+        "bg": "#232a2e",
+        "surface": "#2d353b",
+        "text": "#d3c6aa",
+        "accent": "#a7c080",
+        "up": "#a7c080",
+        "down": "#e67e80"
+      }
+    },
+    {
+      "id": "everforest-light",
+      "name": "Everforest Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "The forest by day: leaf green on warm cream.",
+      "path": "themes/everforest-light.toml",
+      "sha256": "8f947a213c83a7a6fea6f0210f479717600098c6ce62e7b39758823698f53db5",
+      "bytes": 734,
+      "swatch": {
+        "bg": "#efebd4",
+        "surface": "#fdf6e3",
+        "text": "#4a565d",
+        "accent": "#6f8000",
+        "up": "#6f8000",
+        "down": "#e0413e"
+      }
+    },
+    {
+      "id": "flexoki-dark",
+      "name": "Flexoki Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Inky colours made for reading, on warm black.",
+      "path": "themes/flexoki-dark.toml",
+      "sha256": "618e4e223193f10ab9e670b8fd1be1a57980e48751cff7abc99380ffac87e73d",
+      "bytes": 662,
+      "swatch": {
+        "bg": "#100f0f",
+        "surface": "#1c1b1a",
+        "text": "#cecdc3",
+        "accent": "#3aa99f",
+        "up": "#879a39",
+        "down": "#d14d41"
+      }
+    },
+    {
+      "id": "flexoki-light",
+      "name": "Flexoki Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Inky colours made for reading, on warm paper.",
+      "path": "themes/flexoki-light.toml",
+      "sha256": "b0615216838fdc83c8a51a0b332957f84ac0ac88c372ee48f594c61a2265cff4",
+      "bytes": 689,
+      "swatch": {
+        "bg": "#f2f0e5",
+        "surface": "#fffcf0",
+        "text": "#100f0f",
+        "accent": "#24837b",
+        "up": "#66800b",
+        "down": "#af3029"
+      }
+    },
+    {
+      "id": "frostwick",
+      "name": "Frostwick",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "A clear winter morning: glacier blue and berry red on ice.",
+      "path": "themes/frostwick.toml",
+      "sha256": "16583f79148227bd3ae93303d6f3dd99e1929379db147861446859b515ba1e94",
+      "bytes": 659,
+      "swatch": {
+        "bg": "#e3edf3",
+        "surface": "#f7fbfd",
+        "text": "#1d3441",
+        "accent": "#1f7fa8",
+        "up": "#128a85",
+        "down": "#c73e5c"
+      }
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "No colour at all: white candles rise, grey candles fall.",
+      "path": "themes/graphite.toml",
+      "sha256": "12903ab780ca78987b1b786cc65a3edc71cfd9a0288b18eea02f1181493950b8",
+      "bytes": 630,
+      "swatch": {
+        "bg": "#111112",
+        "surface": "#19191b",
+        "text": "#ededef",
+        "accent": "#e4e4e7",
+        "up": "#f4f4f5",
+        "down": "#78787f"
       }
     },
     {
@@ -162,6 +462,106 @@
       }
     },
     {
+      "id": "horizon",
+      "name": "Horizon",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "A warm evening sky: coral, apricot and mint on dusky blue.",
+      "path": "themes/horizon.toml",
+      "sha256": "df8d5fe44c23eab2bb70f63bd153630af3afc83b33962443f45bfc8bb87842be",
+      "bytes": 685,
+      "swatch": {
+        "bg": "#16181e",
+        "surface": "#1c1e26",
+        "text": "#d5d8da",
+        "accent": "#fab795",
+        "up": "#29d398",
+        "down": "#e95678"
+      }
+    },
+    {
+      "id": "kanagawa-dragon",
+      "name": "Kanagawa Dragon",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Kanagawa for late nights: near-black ink and dusty colours.",
+      "path": "themes/kanagawa-dragon.toml",
+      "sha256": "d7d565f1a99887e00dc49c105012f33e07a8db2cb58a6ddceec1e0a0f9daf697",
+      "bytes": 703,
+      "swatch": {
+        "bg": "#0d0c0c",
+        "surface": "#181616",
+        "text": "#c5c9c5",
+        "accent": "#c4b28a",
+        "up": "#87a987",
+        "down": "#c4746e"
+      }
+    },
+    {
+      "id": "kanagawa-lotus",
+      "name": "Kanagawa Lotus",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Kanagawa by daylight: violet ink on aged yellow paper.",
+      "path": "themes/kanagawa-lotus.toml",
+      "sha256": "f52b889f3e615d199c0715c2e991eb51d467db59e81a69eee3f94b50566da474",
+      "bytes": 719,
+      "swatch": {
+        "bg": "#e7dba0",
+        "surface": "#f2ecbc",
+        "text": "#43436c",
+        "accent": "#4d699b",
+        "up": "#577237",
+        "down": "#c84053"
+      }
+    },
+    {
+      "id": "kanagawa-wave",
+      "name": "Kanagawa Wave",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "After Hokusai's great wave: ink blue with washed paper tones.",
+      "path": "themes/kanagawa-wave.toml",
+      "sha256": "1578b5a36a00ba763c2afe67fbedecd0450ed68ec12b681dfacf6fb4af2b851b",
+      "bytes": 699,
+      "swatch": {
+        "bg": "#16161d",
+        "surface": "#1f1f28",
+        "text": "#dcd7ba",
+        "accent": "#7e9cd8",
+        "up": "#98bb6c",
+        "down": "#e46876"
+      }
+    },
+    {
+      "id": "matcha",
+      "name": "Matcha",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Green tea and cream, with a hint of red bean.",
+      "path": "themes/matcha.toml",
+      "sha256": "7362b8458fc4ba865eede64ba97cb4f914b44e7042134298be1364fa0c5b109d",
+      "bytes": 637,
+      "swatch": {
+        "bg": "#e4ead3",
+        "surface": "#f7f9ec",
+        "text": "#2c3724",
+        "accent": "#5b7f2e",
+        "up": "#4e8a3a",
+        "down": "#b04a4f"
+      }
+    },
+    {
       "id": "midnight",
       "name": "Midnight",
       "base": "dark",
@@ -178,6 +578,106 @@
         "text": "#d1d4dc",
         "accent": "#2962ff",
         "up": "#26a69a",
+        "down": "#ef5350"
+      }
+    },
+    {
+      "id": "mosswick",
+      "name": "Mosswick",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "A forest floor after rain: moss green and terracotta on dark pine.",
+      "path": "themes/mosswick.toml",
+      "sha256": "817baecfa8f4230a4a7eb9c5683c035fd291b5c8b2854f57b979c7df465bec27",
+      "bytes": 640,
+      "swatch": {
+        "bg": "#0c1410",
+        "surface": "#131d17",
+        "text": "#e6ead8",
+        "accent": "#c9b458",
+        "up": "#86c06c",
+        "down": "#d9734e"
+      }
+    },
+    {
+      "id": "mulberry",
+      "name": "Mulberry",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Velvet and berries: rose gold and orchid on deep wine.",
+      "path": "themes/mulberry.toml",
+      "sha256": "dfd1c3d7d28f3a7423f5bd012989b4d26f33efb72f7d0f0b7f485e875c2f147f",
+      "bytes": 628,
+      "swatch": {
+        "bg": "#1a0b16",
+        "surface": "#251121",
+        "text": "#f7e3ee",
+        "accent": "#f0a6a0",
+        "up": "#7fd1ae",
+        "down": "#f0507a"
+      }
+    },
+    {
+      "id": "neonwick",
+      "name": "Neonwick",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Neon signs in the rain: electric cyan against hot pink on violet black.",
+      "path": "themes/neonwick.toml",
+      "sha256": "6c86faf889f0da25a7c66ee26ea449a043a40115675f52eec79de9abe82102c8",
+      "bytes": 645,
+      "swatch": {
+        "bg": "#0a0614",
+        "surface": "#120b20",
+        "text": "#f1e9ff",
+        "accent": "#f9f871",
+        "up": "#00f0ff",
+        "down": "#ff2e88"
+      }
+    },
+    {
+      "id": "newsprint",
+      "name": "Newsprint",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Black ink on grey paper: hollow-looking rises, solid black falls.",
+      "path": "themes/newsprint.toml",
+      "sha256": "1b0b5318e4cc8dc03d37b323e5fae608112747cd966f4ccaebc8adf671c55015",
+      "bytes": 688,
+      "swatch": {
+        "bg": "#e9e9e6",
+        "surface": "#f6f6f3",
+        "text": "#161616",
+        "accent": "#1c1c1c",
+        "up": "#8c8c88",
+        "down": "#161616"
+      }
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "For night owls: deep ocean navy with clear, accessible colours.",
+      "path": "themes/night-owl.toml",
+      "sha256": "04b65ae68dd9579f68564c7396d1319b3059ea7141f29ab79387e257c31e2b0b",
+      "bytes": 694,
+      "swatch": {
+        "bg": "#01111d",
+        "surface": "#011627",
+        "text": "#d6deeb",
+        "accent": "#82aaff",
+        "up": "#22da6e",
         "down": "#ef5350"
       }
     },
@@ -199,6 +699,166 @@
         "accent": "#88c0d0",
         "up": "#a3be8c",
         "down": "#bf616a"
+      }
+    },
+    {
+      "id": "one-dark",
+      "name": "One Dark",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "The Atom classic: balanced colours on slate grey.",
+      "path": "themes/one-dark.toml",
+      "sha256": "56a0a49c6f2d3d893f8e56a7534c6526bd17e318cde7c9894fa6579452212f52",
+      "bytes": 683,
+      "swatch": {
+        "bg": "#21252b",
+        "surface": "#282c34",
+        "text": "#c8cdd7",
+        "accent": "#61afef",
+        "up": "#98c379",
+        "down": "#e06c75"
+      }
+    },
+    {
+      "id": "one-light",
+      "name": "One Light",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "The light side of Atom: clear colours on clean grey.",
+      "path": "themes/one-light.toml",
+      "sha256": "ee5d22b3bb6703e910a58a39dede1935fe2f934a5ec872b60ef1d1bb1d1162e4",
+      "bytes": 739,
+      "swatch": {
+        "bg": "#eaeaeb",
+        "surface": "#fafafa",
+        "text": "#383a42",
+        "accent": "#4078f2",
+        "up": "#3d8b3c",
+        "down": "#e45649"
+      }
+    },
+    {
+      "id": "oxocarbon",
+      "name": "Oxocarbon",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "After IBM's Carbon: industrial grey with electric pink, teal and blue.",
+      "path": "themes/oxocarbon.toml",
+      "sha256": "f84a48fb7506cc3306ed63a34b1a81259b719d4d146a099d661ecef9754c1e01",
+      "bytes": 709,
+      "swatch": {
+        "bg": "#0c0c0c",
+        "surface": "#161616",
+        "text": "#f2f4f8",
+        "accent": "#78a9ff",
+        "up": "#42be65",
+        "down": "#ee5396"
+      }
+    },
+    {
+      "id": "petalwick",
+      "name": "Petalwick",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Cherry blossom over soft pink paper, with leaf green for the rises.",
+      "path": "themes/petalwick.toml",
+      "sha256": "0b640cab69927c7f3239009c226ccd4f16ce1cbf30791974cb3a08ef5bfb120d",
+      "bytes": 668,
+      "swatch": {
+        "bg": "#fae6ea",
+        "surface": "#fff7f8",
+        "text": "#43262f",
+        "accent": "#c8406f",
+        "up": "#3f8f6b",
+        "down": "#cf3f5f"
+      }
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "A green monitor in a dark room: bright and dim phosphor, and nothing else.",
+      "path": "themes/phosphor.toml",
+      "sha256": "95beb7f125257bfce621459632ff0622655cbbe5e45f0ec3bd73b06cbc0fae84",
+      "bytes": 670,
+      "swatch": {
+        "bg": "#020602",
+        "surface": "#071008",
+        "text": "#7dff9b",
+        "accent": "#b6ff6e",
+        "up": "#5dff7f",
+        "down": "#2f9a4a"
+      }
+    },
+    {
+      "id": "poimandres",
+      "name": "Poimandres",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Calm blue haze with a single bright mint.",
+      "path": "themes/poimandres.toml",
+      "sha256": "0e58d2db395e25ddf82415d51f3652b688935ab8e17da36271f092ceb7f53a6a",
+      "bytes": 671,
+      "swatch": {
+        "bg": "#171922",
+        "surface": "#1b1e28",
+        "text": "#e4f0fb",
+        "accent": "#add7ff",
+        "up": "#5de4c7",
+        "down": "#d0679d"
+      }
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Soho vibes: muted plum with rose, gold and foam.",
+      "path": "themes/rose-pine.toml",
+      "sha256": "4f4c5e302caa263ebd4088f13580495473ab9656a450adb6e4e4e39920d32b4d",
+      "bytes": 643,
+      "swatch": {
+        "bg": "#191724",
+        "surface": "#1f1d2e",
+        "text": "#e0def4",
+        "accent": "#ebbcba",
+        "up": "#9ccfd8",
+        "down": "#eb6f92"
+      }
+    },
+    {
+      "id": "rose-pine-dawn",
+      "name": "Rosé Pine Dawn",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Rosé Pine in the morning: soft ink on warm, pale rose paper.",
+      "path": "themes/rose-pine-dawn.toml",
+      "sha256": "bcbee613eb46a0201073686370faf1209116349fd2d5b82ae20497735b1199bc",
+      "bytes": 719,
+      "swatch": {
+        "bg": "#f2e9e1",
+        "surface": "#fffaf3",
+        "text": "#464261",
+        "accent": "#b4637a",
+        "up": "#286983",
+        "down": "#b4637a"
       }
     },
     {
@@ -242,6 +902,26 @@
       }
     },
     {
+      "id": "synthwave-84",
+      "name": "Synthwave '84",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Neon sunset over a purple grid, straight from the eighties.",
+      "path": "themes/synthwave-84.toml",
+      "sha256": "8e86c1111aa42a8f07cbb77fa87440cf2098115e454493d32897b7eb3f955780",
+      "bytes": 698,
+      "swatch": {
+        "bg": "#1c1729",
+        "surface": "#262335",
+        "text": "#ffffff",
+        "accent": "#ff7edb",
+        "up": "#72f1b8",
+        "down": "#fe4450"
+      }
+    },
+    {
       "id": "terminal",
       "name": "Terminal",
       "base": "dark",
@@ -262,6 +942,26 @@
       }
     },
     {
+      "id": "tidewick",
+      "name": "Tidewick",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Deep sea at night: glowing plankton green and coral in dark teal water.",
+      "path": "themes/tidewick.toml",
+      "sha256": "7ec415bc5467eb28741b706d1b2fce1efbfb314d1de674707045eb2f8f6d3fcb",
+      "bytes": 645,
+      "swatch": {
+        "bg": "#04141a",
+        "surface": "#08202a",
+        "text": "#d9f1f2",
+        "accent": "#2fd6c8",
+        "up": "#3fe0b0",
+        "down": "#ff7f6e"
+      }
+    },
+    {
       "id": "tokyo-night",
       "name": "Tokyo Night",
       "base": "dark",
@@ -279,6 +979,66 @@
         "accent": "#7aa2f7",
         "up": "#9ece6a",
         "down": "#f7768e"
+      }
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "MIT",
+      "description": "Almost no colour: peach and mint on black.",
+      "path": "themes/vesper.toml",
+      "sha256": "9c887706151b4d52871b87064ff309a882c271c1dbde6ca132edd7ed0c6a6287",
+      "bytes": 654,
+      "swatch": {
+        "bg": "#0b0b0b",
+        "surface": "#101010",
+        "text": "#ffffff",
+        "accent": "#ffc799",
+        "up": "#99ffe4",
+        "down": "#ff8080"
+      }
+    },
+    {
+      "id": "voidwick",
+      "name": "Voidwick",
+      "base": "dark",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "True black for OLED screens, with calm grey text and soft candles.",
+      "path": "themes/voidwick.toml",
+      "sha256": "d3b71fd3039e8de3af01bb6bdb43e2fdf64824f941e757fd854dc2eea6c894fa",
+      "bytes": 717,
+      "swatch": {
+        "bg": "#000000",
+        "surface": "#000000",
+        "text": "#d6d8de",
+        "accent": "#8fa3ff",
+        "up": "#56c596",
+        "down": "#e0667a"
+      }
+    },
+    {
+      "id": "wisteria",
+      "name": "Wisteria",
+      "base": "light",
+      "version": "1.0.0",
+      "author": "openwick",
+      "license": "AGPL-3.0-only",
+      "description": "Lilac shade on a spring day: violet ink on pale lavender.",
+      "path": "themes/wisteria.toml",
+      "sha256": "a39812c744a651dadc5219979c36e92724657710f76e97e47f8ebb0469c0df1f",
+      "bytes": 655,
+      "swatch": {
+        "bg": "#e9e4f5",
+        "surface": "#faf8ff",
+        "text": "#2f2747",
+        "accent": "#7350c4",
+        "up": "#2f8a78",
+        "down": "#c9447a"
       }
     }
   ]

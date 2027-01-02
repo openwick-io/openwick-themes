@@ -1,0 +1,36 @@
+# Phosphor for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "phosphor"
+name = "Phosphor"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "A green monitor in a dark room: bright and dim phosphor, and nothing else."
+
+[ui]
+bg = "#020602"
+surface = "#071008"
+surface-2 = "#0d1b0f"
+surface-3 = "#15291a"
+text = "#7dff9b"
+text-2 = "#5fd97c"
+muted = "#43a35a"
+faint = "#2f7040"
+accent = "#b6ff6e"
+up = "#5dff7f"
+down = "#2f9a4a"
+info = "#9dffb5"
+neutral = "#b6ff6e"
+warn = "#d8ff7a"
+on-danger = "#020602"
+
+[syntax]
+keyword = "#b6ff6e"
+function = "#9dffb5"
+string = "#5dff7f"
+number = "#d8ff7a"
+builtin = "#5fd97c"

@@ -1,0 +1,36 @@
+# Broadsheet for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "broadsheet"
+name = "Broadsheet"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "The financial pages: dark ink, claret and bottle green on salmon paper."
+
+[ui]
+bg = "#f5dfcb"
+surface = "#fff1e5"
+surface-2 = "#f9e6d6"
+surface-3 = "#ecd3bd"
+text = "#2b2320"
+text-2 = "#544740"
+muted = "#7b6b61"
+faint = "#a89587"
+accent = "#8f1d3f"
+up = "#1f6f5c"
+down = "#b3262e"
+info = "#1f5f8b"
+neutral = "#6b4a8a"
+warn = "#a86a12"
+accent-ink = "#fff1e5"
+
+[syntax]
+keyword = "#8f1d3f"
+function = "#1f5f8b"
+string = "#1f6f5c"
+number = "#a0520f"
+builtin = "#6b4a8a"

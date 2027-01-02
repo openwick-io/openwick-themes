@@ -1,0 +1,36 @@
+# Clearwick Light for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "clearwick-light"
+name = "Clearwick Light"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Made for colour-blind eyes, on white: blue candles rise, orange candles fall."
+
+[ui]
+bg = "#eef0f3"
+surface = "#ffffff"
+surface-2 = "#f4f5f7"
+surface-3 = "#e5e8ec"
+text = "#16191d"
+text-2 = "#3b424b"
+muted = "#66707c"
+faint = "#98a1ac"
+accent = "#0072b2"
+up = "#0072b2"
+down = "#d55e00"
+info = "#0072b2"
+neutral = "#a8507f"
+warn = "#b27a00"
+accent-ink = "#ffffff"
+
+[syntax]
+keyword = "#a8507f"
+function = "#0072b2"
+string = "#00795a"
+number = "#b84f00"
+builtin = "#3f6d8c"

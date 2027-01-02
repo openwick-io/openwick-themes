@@ -1,0 +1,36 @@
+# Petalwick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "petalwick"
+name = "Petalwick"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Cherry blossom over soft pink paper, with leaf green for the rises."
+
+[ui]
+bg = "#fae6ea"
+surface = "#fff7f8"
+surface-2 = "#fcedf0"
+surface-3 = "#f3d7dd"
+text = "#43262f"
+text-2 = "#694650"
+muted = "#8f6c76"
+faint = "#b899a1"
+accent = "#c8406f"
+up = "#3f8f6b"
+down = "#cf3f5f"
+info = "#4a7fc0"
+neutral = "#9560b8"
+warn = "#c27a2c"
+accent-ink = "#ffffff"
+
+[syntax]
+keyword = "#9560b8"
+function = "#cf4a78"
+string = "#3f8f6b"
+number = "#c0662a"
+builtin = "#4a7fc0"

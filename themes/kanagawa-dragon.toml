@@ -1,0 +1,35 @@
+# Kanagawa Dragon for Openwick.
+# Palette: Kanagawa by Tommaso Laurenzi (https://github.com/rebelot/kanagawa.nvim), MIT.
+format = 1
+
+[meta]
+id = "kanagawa-dragon"
+name = "Kanagawa Dragon"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Kanagawa for late nights: near-black ink and dusty colours."
+
+[ui]
+bg = "#0d0c0c"
+surface = "#181616"
+surface-2 = "#282727"
+surface-3 = "#393836"
+text = "#c5c9c5"
+text-2 = "#b4b8b0"
+muted = "#9e9b93"
+faint = "#737c73"
+accent = "#c4b28a"
+up = "#87a987"
+down = "#c4746e"
+info = "#8ba4b0"
+neutral = "#a292a3"
+warn = "#b6927b"
+
+[syntax]
+keyword = "#8992a7"
+function = "#8ba4b0"
+string = "#8a9a7b"
+number = "#a292a3"
+builtin = "#8ea4a2"

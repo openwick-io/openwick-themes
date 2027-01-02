@@ -1,0 +1,35 @@
+# Synthwave '84 for Openwick.
+# Palette: SynthWave '84 by Robb Owen (https://github.com/robb0wen/synthwave-vscode), MIT.
+format = 1
+
+[meta]
+id = "synthwave-84"
+name = "Synthwave '84"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Neon sunset over a purple grid, straight from the eighties."
+
+[ui]
+bg = "#1c1729"
+surface = "#262335"
+surface-2 = "#2f2b45"
+surface-3 = "#413a5e"
+text = "#ffffff"
+text-2 = "#dcd7ec"
+muted = "#a8a3c4"
+faint = "#848bbd"
+accent = "#ff7edb"
+up = "#72f1b8"
+down = "#fe4450"
+info = "#36f9f6"
+neutral = "#ff7edb"
+warn = "#fede5d"
+
+[syntax]
+keyword = "#fede5d"
+function = "#36f9f6"
+string = "#ff8b39"
+number = "#f97e72"
+builtin = "#ff7edb"

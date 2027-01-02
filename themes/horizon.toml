@@ -1,0 +1,35 @@
+# Horizon for Openwick.
+# Palette: Horizon by Jonathan Olaleye (https://github.com/jolaleye/horizon-theme-vscode), MIT.
+format = 1
+
+[meta]
+id = "horizon"
+name = "Horizon"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "A warm evening sky: coral, apricot and mint on dusky blue."
+
+[ui]
+bg = "#16181e"
+surface = "#1c1e26"
+surface-2 = "#232530"
+surface-3 = "#2e303e"
+text = "#d5d8da"
+text-2 = "#bdc0c2"
+muted = "#8f9299"
+faint = "#6c6f93"
+accent = "#fab795"
+up = "#29d398"
+down = "#e95678"
+info = "#26bbd9"
+neutral = "#b877db"
+warn = "#fab795"
+
+[syntax]
+keyword = "#b877db"
+function = "#25b0bc"
+string = "#fab795"
+number = "#f09483"
+builtin = "#e95678"

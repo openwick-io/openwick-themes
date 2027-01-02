@@ -1,0 +1,37 @@
+# Newsprint for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "newsprint"
+name = "Newsprint"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Black ink on grey paper: hollow-looking rises, solid black falls."
+
+[ui]
+bg = "#e9e9e6"
+surface = "#f6f6f3"
+surface-2 = "#eeeeea"
+surface-3 = "#dededa"
+text = "#161616"
+text-2 = "#3c3c3b"
+muted = "#666664"
+faint = "#989894"
+accent = "#1c1c1c"
+up = "#8c8c88"
+down = "#161616"
+info = "#4a4a48"
+neutral = "#5c5c5a"
+warn = "#6e6e6b"
+accent-ink = "#f6f6f3"
+on-danger = "#f6f6f3"
+
+[syntax]
+keyword = "#161616"
+function = "#3c3c3b"
+string = "#5c5c5a"
+number = "#4a4a48"
+builtin = "#6e6e6b"

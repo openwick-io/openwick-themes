@@ -1,0 +1,36 @@
+# Frostwick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "frostwick"
+name = "Frostwick"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "A clear winter morning: glacier blue and berry red on ice."
+
+[ui]
+bg = "#e3edf3"
+surface = "#f7fbfd"
+surface-2 = "#edf4f8"
+surface-3 = "#d8e5ed"
+text = "#1d3441"
+text-2 = "#3a5563"
+muted = "#5f7b8a"
+faint = "#90a7b3"
+accent = "#1f7fa8"
+up = "#128a85"
+down = "#c73e5c"
+info = "#2f7fc4"
+neutral = "#6f62c0"
+warn = "#b07a1e"
+accent-ink = "#ffffff"
+
+[syntax]
+keyword = "#6f62c0"
+function = "#1f7fa8"
+string = "#128a85"
+number = "#b0602a"
+builtin = "#c73e5c"
