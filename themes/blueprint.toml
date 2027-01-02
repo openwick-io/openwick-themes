@@ -1,0 +1,40 @@
+# Blueprint for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "blueprint"
+name = "Blueprint"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "An architect's drawing: white and sky blue lines on drafting blue."
+
+[ui]
+bg = "#0b2a55"
+surface = "#103468"
+surface-2 = "#174079"
+surface-3 = "#21508f"
+text = "#f2f7ff"
+text-2 = "#cfe0f8"
+muted = "#9fbde6"
+faint = "#7599cc"
+accent = "#ffd166"
+up = "#ffffff"
+down = "#6fb1ff"
+info = "#8fd0ff"
+neutral = "#c5b8ff"
+warn = "#ffd166"
+line = "#f2f7ff1f"
+line-2 = "#f2f7ff33"
+line-3 = "#f2f7ff55"
+grid-line = "#f2f7ff14"
+on-danger = "#0b2a55"
+
+[syntax]
+keyword = "#ffd166"
+function = "#8fd0ff"
+string = "#ffffff"
+number = "#ffb38a"
+builtin = "#c5b8ff"

@@ -1,0 +1,35 @@
+# Emberwick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "emberwick"
+name = "Emberwick"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "The last glow of a fire: golden candles that fade to ember red, on warm charcoal."
+
+[ui]
+bg = "#120c09"
+surface = "#1b1310"
+surface-2 = "#271c17"
+surface-3 = "#382820"
+text = "#f6e7d8"
+text-2 = "#dfc8b3"
+muted = "#a8907c"
+faint = "#7c6757"
+accent = "#ff8a3d"
+up = "#ffc05c"
+down = "#c9472f"
+info = "#f0a884"
+neutral = "#d98fa0"
+warn = "#ffc05c"
+
+[syntax]
+keyword = "#ff8a3d"
+function = "#ffc05c"
+string = "#d9b38c"
+number = "#f2745a"
+builtin = "#e8a07a"

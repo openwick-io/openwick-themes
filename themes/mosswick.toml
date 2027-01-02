@@ -1,0 +1,35 @@
+# Mosswick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "mosswick"
+name = "Mosswick"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "A forest floor after rain: moss green and terracotta on dark pine."
+
+[ui]
+bg = "#0c1410"
+surface = "#131d17"
+surface-2 = "#1c2921"
+surface-3 = "#283a2f"
+text = "#e6ead8"
+text-2 = "#c8d0b8"
+muted = "#92a08c"
+faint = "#69786a"
+accent = "#c9b458"
+up = "#86c06c"
+down = "#d9734e"
+info = "#7fb8a4"
+neutral = "#c495b0"
+warn = "#e0b04c"
+
+[syntax]
+keyword = "#c9b458"
+function = "#86c06c"
+string = "#b7cf8e"
+number = "#e0955e"
+builtin = "#7fb8a4"

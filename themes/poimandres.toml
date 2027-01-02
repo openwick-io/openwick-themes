@@ -1,0 +1,35 @@
+# Poimandres for Openwick.
+# Palette: Poimandres by Paul Henschel (https://github.com/drcmda/poimandres-theme), MIT.
+format = 1
+
+[meta]
+id = "poimandres"
+name = "Poimandres"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Calm blue haze with a single bright mint."
+
+[ui]
+bg = "#171922"
+surface = "#1b1e28"
+surface-2 = "#252936"
+surface-3 = "#303340"
+text = "#e4f0fb"
+text-2 = "#c3cde6"
+muted = "#a6accd"
+faint = "#767c9d"
+accent = "#add7ff"
+up = "#5de4c7"
+down = "#d0679d"
+info = "#89ddff"
+neutral = "#f087bd"
+warn = "#fffac2"
+
+[syntax]
+keyword = "#91b4d5"
+function = "#add7ff"
+string = "#5de4c7"
+number = "#fffac2"
+builtin = "#d0679d"

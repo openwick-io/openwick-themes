@@ -1,0 +1,35 @@
+# Neonwick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "neonwick"
+name = "Neonwick"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Neon signs in the rain: electric cyan against hot pink on violet black."
+
+[ui]
+bg = "#0a0614"
+surface = "#120b20"
+surface-2 = "#1d1332"
+surface-3 = "#2c1d4a"
+text = "#f1e9ff"
+text-2 = "#cfc0ee"
+muted = "#9b8ac4"
+faint = "#6f5f99"
+accent = "#f9f871"
+up = "#00f0ff"
+down = "#ff2e88"
+info = "#00f0ff"
+neutral = "#b26bff"
+warn = "#f9f871"
+
+[syntax]
+keyword = "#ff2e88"
+function = "#00f0ff"
+string = "#f9f871"
+number = "#b26bff"
+builtin = "#4dffb8"

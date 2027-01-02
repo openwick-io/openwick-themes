@@ -1,0 +1,39 @@
+# Voidwick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "voidwick"
+name = "Voidwick"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "True black for OLED screens, with calm grey text and soft candles."
+
+[ui]
+bg = "#000000"
+surface = "#000000"
+surface-2 = "#0f0f11"
+surface-3 = "#1c1c20"
+text = "#d6d8de"
+text-2 = "#b0b3bc"
+muted = "#7f838e"
+faint = "#5a5e68"
+accent = "#8fa3ff"
+up = "#56c596"
+down = "#e0667a"
+info = "#7fb4ff"
+neutral = "#b79cf0"
+warn = "#e3b56b"
+line = "#1a1a1e"
+line-2 = "#26262c"
+line-3 = "#3a3a42"
+grid-line = "#0e0e10"
+
+[syntax]
+keyword = "#b79cf0"
+function = "#8fa3ff"
+string = "#56c596"
+number = "#e3b56b"
+builtin = "#6fcfd6"

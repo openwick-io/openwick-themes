@@ -1,0 +1,35 @@
+# Tidewick for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "tidewick"
+name = "Tidewick"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Deep sea at night: glowing plankton green and coral in dark teal water."
+
+[ui]
+bg = "#04141a"
+surface = "#08202a"
+surface-2 = "#0e2d39"
+surface-3 = "#163d4c"
+text = "#d9f1f2"
+text-2 = "#b4d6da"
+muted = "#7ea5ad"
+faint = "#577d86"
+accent = "#2fd6c8"
+up = "#3fe0b0"
+down = "#ff7f6e"
+info = "#57b8ff"
+neutral = "#a79bff"
+warn = "#ffd27a"
+
+[syntax]
+keyword = "#a79bff"
+function = "#57b8ff"
+string = "#3fe0b0"
+number = "#ffd27a"
+builtin = "#2fd6c8"

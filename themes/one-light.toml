@@ -1,0 +1,37 @@
+# One Light for Openwick.
+# Palette: One Light by GitHub, from the Atom editor (https://github.com/atom/one-light-syntax), MIT.
+format = 1
+
+[meta]
+id = "one-light"
+name = "One Light"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "The light side of Atom: clear colours on clean grey."
+
+[ui]
+bg = "#eaeaeb"
+surface = "#fafafa"
+surface-2 = "#f0f0f1"
+surface-3 = "#e0e0e2"
+text = "#383a42"
+text-2 = "#50525c"
+muted = "#696c77"
+faint = "#a0a1a7"
+accent = "#4078f2"
+up = "#3d8b3c"
+down = "#e45649"
+info = "#0184bc"
+neutral = "#a626a4"
+warn = "#c18401"
+accent-ink = "#ffffff"
+accent-text = "#3568e0"
+
+[syntax]
+keyword = "#a626a4"
+function = "#4078f2"
+string = "#3d8b3c"
+number = "#986801"
+builtin = "#0184bc"

@@ -1,0 +1,35 @@
+# Flexoki Dark for Openwick.
+# Palette: Flexoki by Steph Ango (https://stephango.com/flexoki), MIT.
+format = 1
+
+[meta]
+id = "flexoki-dark"
+name = "Flexoki Dark"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Inky colours made for reading, on warm black."
+
+[ui]
+bg = "#100f0f"
+surface = "#1c1b1a"
+surface-2 = "#282726"
+surface-3 = "#343331"
+text = "#cecdc3"
+text-2 = "#b7b5ac"
+muted = "#878580"
+faint = "#6f6e69"
+accent = "#3aa99f"
+up = "#879a39"
+down = "#d14d41"
+info = "#4385be"
+neutral = "#8b7ec8"
+warn = "#d0a215"
+
+[syntax]
+keyword = "#879a39"
+function = "#da702c"
+string = "#3aa99f"
+number = "#8b7ec8"
+builtin = "#ce5d97"

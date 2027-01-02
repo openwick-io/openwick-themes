@@ -1,0 +1,36 @@
+# Kanagawa Lotus for Openwick.
+# Palette: Kanagawa by Tommaso Laurenzi (https://github.com/rebelot/kanagawa.nvim), MIT.
+format = 1
+
+[meta]
+id = "kanagawa-lotus"
+name = "Kanagawa Lotus"
+base = "light"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Kanagawa by daylight: violet ink on aged yellow paper."
+
+[ui]
+bg = "#e7dba0"
+surface = "#f2ecbc"
+surface-2 = "#e5ddb0"
+surface-3 = "#dcd5ac"
+text = "#43436c"
+text-2 = "#545464"
+muted = "#716e61"
+faint = "#8a8980"
+accent = "#4d699b"
+up = "#577237"
+down = "#c84053"
+info = "#4e8ca2"
+neutral = "#624c83"
+warn = "#cc6d00"
+accent-ink = "#f2ecbc"
+
+[syntax]
+keyword = "#624c83"
+function = "#4d699b"
+string = "#577237"
+number = "#b35b79"
+builtin = "#597b75"

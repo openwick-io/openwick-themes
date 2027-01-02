@@ -1,0 +1,35 @@
+# Everforest Dark for Openwick.
+# Palette: Everforest by Sainnhe Park (https://github.com/sainnhe/everforest), MIT.
+format = 1
+
+[meta]
+id = "everforest-dark"
+name = "Everforest Dark"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "A calm forest: warm cream text on green-grey."
+
+[ui]
+bg = "#232a2e"
+surface = "#2d353b"
+surface-2 = "#343f44"
+surface-3 = "#3d484d"
+text = "#d3c6aa"
+text-2 = "#c0b799"
+muted = "#9da9a0"
+faint = "#7a8478"
+accent = "#a7c080"
+up = "#a7c080"
+down = "#e67e80"
+info = "#7fbbb3"
+neutral = "#d699b6"
+warn = "#dbbc7f"
+
+[syntax]
+keyword = "#e67e80"
+function = "#a7c080"
+string = "#83c092"
+number = "#d699b6"
+builtin = "#dbbc7f"

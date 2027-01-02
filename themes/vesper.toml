@@ -1,0 +1,35 @@
+# Vesper for Openwick.
+# Palette: Vesper by Rauno Freiberg (https://github.com/raunofreiberg/vesper), MIT.
+format = 1
+
+[meta]
+id = "vesper"
+name = "Vesper"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "Almost no colour: peach and mint on black."
+
+[ui]
+bg = "#0b0b0b"
+surface = "#101010"
+surface-2 = "#1c1c1c"
+surface-3 = "#282828"
+text = "#ffffff"
+text-2 = "#d0d0d0"
+muted = "#a0a0a0"
+faint = "#6e6e6e"
+accent = "#ffc799"
+up = "#99ffe4"
+down = "#ff8080"
+info = "#99ffe4"
+neutral = "#ffc799"
+warn = "#ffc799"
+
+[syntax]
+keyword = "#a0a0a0"
+function = "#ffc799"
+string = "#99ffe4"
+number = "#ffc799"
+builtin = "#ff8080"

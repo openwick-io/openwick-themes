@@ -1,0 +1,35 @@
+# Night Owl for Openwick.
+# Palette: Night Owl by Sarah Drasner (https://github.com/sdras/night-owl-vscode-theme), MIT.
+format = 1
+
+[meta]
+id = "night-owl"
+name = "Night Owl"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "MIT"
+description = "For night owls: deep ocean navy with clear, accessible colours."
+
+[ui]
+bg = "#01111d"
+surface = "#011627"
+surface-2 = "#0b253a"
+surface-3 = "#1d3b53"
+text = "#d6deeb"
+text-2 = "#c0cbdc"
+muted = "#8097ad"
+faint = "#5f7e97"
+accent = "#82aaff"
+up = "#22da6e"
+down = "#ef5350"
+info = "#7fdbca"
+neutral = "#c792ea"
+warn = "#ecc48d"
+
+[syntax]
+keyword = "#c792ea"
+function = "#82aaff"
+string = "#ecc48d"
+number = "#f78c6c"
+builtin = "#7fdbca"

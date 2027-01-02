@@ -1,0 +1,35 @@
+# Mulberry for Openwick.
+# An original Openwick theme.
+format = 1
+
+[meta]
+id = "mulberry"
+name = "Mulberry"
+base = "dark"
+version = "1.0.0"
+author = "openwick"
+license = "AGPL-3.0-only"
+description = "Velvet and berries: rose gold and orchid on deep wine."
+
+[ui]
+bg = "#1a0b16"
+surface = "#251121"
+surface-2 = "#33192e"
+surface-3 = "#48243f"
+text = "#f7e3ee"
+text-2 = "#dfbdd0"
+muted = "#ae8a9f"
+faint = "#82637a"
+accent = "#f0a6a0"
+up = "#7fd1ae"
+down = "#f0507a"
+info = "#b59cff"
+neutral = "#e08ad8"
+warn = "#f2c078"
+
+[syntax]
+keyword = "#e08ad8"
+function = "#f0a6a0"
+string = "#7fd1ae"
+number = "#f2c078"
+builtin = "#b59cff"
